@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vikas Chaudhary | Web Developer</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+
+background:#050816;
+color:white;
+overflow-x:hidden;
+
+}
+
+body::-webkit-scrollbar{
+width:8px;
+}
+
+body::-webkit-scrollbar-thumb{
+background:#00d4ff;
+border-radius:20px;
+}
+
+header{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(15px);
+z-index:999;
+
+}
+
+.logo{
+
+font-size:30px;
+font-weight:700;
+color:#00d4ff;
+letter-spacing:2px;
+
+}
+
+nav a{
+
+color:white;
+text-decoration:none;
+margin-left:35px;
+font-size:17px;
+transition:.4s;
+
+}
+
+nav a:hover{
+
+color:#00d4ff;
+
+}
+
+.hero{
+
+height:100vh;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:120px 8%;
+
+}
+
+.left{
+
+width:50%;
+
+}
+
+.left h3{
+
+font-size:30px;
+margin-bottom:10px;
+
+}
+
+.left h1{
+
+font-size:65px;
+margin-bottom:15px;
+
+}
+
+.left h2{
+
+font-size:35px;
+margin-bottom:20px;
+color:#00d4ff;
+
+}
+
+.left p{
+
+font-size:17px;
+line-height:30px;
+color:#ccc;
+
+}
+
+.btn{
+
+display:inline-block;
+margin-top:35px;
+padding:14px 40px;
+background:#00d4ff;
+color:#000;
+font-weight:bold;
+border-radius:40px;
+text-decoration:none;
+transition:.5s;
+
+}
+
+.btn:hover{
+
+transform:translateY(-5px);
+box-shadow:0 0 30px cyan;
+
+}
+
+.right{
+
+width:40%;
+display:flex;
+justify-content:center;
+
+}
+
+.circle{
+
+width:420px;
+height:420px;
+border-radius:50%;
+background:linear-gradient(45deg,#00d4ff,#7f5af0);
+display:flex;
+justify-content:center;
+align-items:center;
+animation:rotate 8s linear infinite;
+
+}
+
+.circle img{
+
+width:390px;
+height:390px;
+border-radius:50%;
+object-fit:cover;
+border:8px solid #050816;
+
+}
+
+@keyframes rotate{
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+.bg1{
+
+position:absolute;
+width:250px;
+height:250px;
+background:#00d4ff;
+filter:blur(160px);
+left:-100px;
+top:120px;
+opacity:.4;
+
+}
+
+.bg2{
+
+position:absolute;
+width:250px;
+height:250px;
+background:#7f5af0;
+filter:blur(160px);
+right:-100px;
+bottom:100px;
+opacity:.4;
+
+}
+
+section{
+
+padding:100px 8%;
+
+}
+
+.title{
+
+font-size:45px;
+margin-bottom:60px;
+text-align:center;
+color:#00d4ff;
+
+}
+
+.about{
+
+display:flex;
+gap:50px;
+align-items:center;
+
+}
+
+.about img{
+
+width:330px;
+border-radius:20px;
+
+}
+
+.about-text{
+
+font-size:18px;
+line-height:35px;
+color:#ddd;
+
+}
+
+@media(max-width:900px){
+
+.hero{
+
+flex-direction:column;
+text-align:center;
+height:auto;
+padding-top:150px;
+
+}
+
+.left{
+
+width:100%;
+
+}
+
+.right{
+
+width:100%;
+margin-top:60px;
+
+}
+
+.left h1{
+
+font-size:45px;
+
+}
+
+.circle{
+
+width:300px;
+height:300px;
+
+}
+
+.circle img{
+
+width:270px;
+height:270px;
+
+}
+
+.about{
+
+flex-direction:column;
+
+}
+
+nav{
+
+display:none;
+
+}
+
+}
+/* ================= SKILLS ================= */
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.skill{
+background:rgba(255,255,255,.05);
+padding:25px;
+border-radius:15px;
+backdrop-filter:blur(10px);
+transition:.4s;
+}
+
+.skill:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px cyan;
+}
+
+.skill h3{
+margin-bottom:15px;
+}
+
+.bar{
+width:100%;
+height:10px;
+background:#222;
+border-radius:20px;
+overflow:hidden;
+}
+
+.fill{
+height:100%;
+width:0%;
+background:linear-gradient(90deg,#00d4ff,#7f5af0);
+border-radius:20px;
+transition:2s;
+}
+
+/* SERVICES */
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:50px;
+}
+
+.service{
+padding:35px;
+text-align:center;
+background:rgba(255,255,255,.05);
+border-radius:20px;
+transition:.4s;
+}
+
+.service:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px cyan;
+}
+
+.service h2{
+margin-bottom:15px;
+color:#00d4ff;
+}
+
+.service p{
+color:#ccc;
+line-height:28px;
+}
+
+/* COUNTER */
+
+.counter{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:30px;
+margin-top:70px;
+}
+
+.box{
+text-align:center;
+padding:30px;
+background:rgba(255,255,255,.05);
+border-radius:15px;
+}
+
+.box h1{
+font-size:50px;
+color:#00d4ff;
+}
+
+.box p{
+margin-top:10px;
+color:#ccc;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="bg1"></div>
+<div class="bg2"></div>
+
+<header>
+
+<div class="logo">VC.</div>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="left">
+
+<h3>Hello, I'm</h3>
+
+<h1>Vikas Chaudhary</h1>
+
+<h2 id="typing"></h2>
+
+<p>
+
+I am a passionate Web Developer who creates modern,
+responsive and animated websites using HTML, CSS and JavaScript.
+I love building beautiful user interfaces with smooth animations.
+
+</p>
+
+<a href="#contact" class="btn">
+
+Hire Me
+
+</a>
+
+</div>
+
+<div class="right">
+
+<div class="circle">
+
+<img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=700" alt="">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h1 class="title">
+
+About Me
+
+</h1>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=700">
+
+<div class="about-text">
+
+Hi! I'm <b style="color:#00d4ff;">Vikas Chaudhary</b>, a creative Web Developer who enjoys designing modern and interactive websites.
+
+I specialize in HTML, CSS and JavaScript. I focus on responsive layouts, animations and user-friendly interfaces.
+
+My goal is to create websites that are fast, attractive and professional.
+
+</div>
+
+</div>
+
+</section>
+  /* ================= SKILLS ================= */
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.skill{
+background:rgba(255,255,255,.05);
+padding:25px;
+border-radius:15px;
+backdrop-filter:blur(10px);
+transition:.4s;
+}
+
+.skill:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px cyan;
+}
+
+.skill h3{
+margin-bottom:15px;
+}
+
+.bar{
+width:100%;
+height:10px;
+background:#222;
+border-radius:20px;
+overflow:hidden;
+}
+
+.fill{
+height:100%;
+width:0%;
+background:linear-gradient(90deg,#00d4ff,#7f5af0);
+border-radius:20px;
+transition:2s;
+}
+
+/* SERVICES */
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:50px;
+}
+
+.service{
+padding:35px;
+text-align:center;
+background:rgba(255,255,255,.05);
+border-radius:20px;
+transition:.4s;
+}
+
+.service:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px cyan;
+}
+
+.service h2{
+margin-bottom:15px;
+color:#00d4ff;
+}
+
+.service p{
+color:#ccc;
+line-height:28px;
+}
+
+/* COUNTER */
+
+.counter{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:30px;
+margin-top:70px;
+}
+
+.box{
+text-align:center;
+padding:30px;
+background:rgba(255,255,255,.05);
+border-radius:15px;
+}
+
+.box h1{
+font-size:50px;
+color:#00d4ff;
+}
+
+.box p{
+margin-top:10px;
+color:#ccc;
+}
+/* ================= PROJECTS ================= */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+margin-top:50px;
+}
+
+.project{
+background:rgba(255,255,255,.05);
+border-radius:20px;
+overflow:hidden;
+transition:.4s;
+backdrop-filter:blur(10px);
+}
+
+.project:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px cyan;
+}
+
+.project img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.project-content{
+padding:25px;
+}
+
+.project-content h2{
+margin-bottom:15px;
+color:#00d4ff;
+}
+
+.project-content p{
+color:#ccc;
+line-height:28px;
+}
+
+/* CONTACT */
+
+.contact-box{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:40px;
+margin-top:50px;
+}
+
+.contact-info h2{
+color:#00d4ff;
+margin-bottom:20px;
+}
+
+.contact-info p{
+margin:15px 0;
+color:#ccc;
+}
+
+.contact-form input,
+.contact-form textarea{
+
+width:100%;
+padding:15px;
+margin-bottom:20px;
+border:none;
+outline:none;
+border-radius:10px;
+background:#111827;
+color:white;
+
+}
+
+.contact-form textarea{
+
+height:180px;
+resize:none;
+
+}
+
+.contact-form button{
+
+padding:15px 40px;
+border:none;
+background:#00d4ff;
+font-size:17px;
+font-weight:bold;
+border-radius:40px;
+cursor:pointer;
+transition:.4s;
+
+}
+
+.contact-form button:hover{
+
+box-shadow:0 0 25px cyan;
+transform:translateY(-5px);
+
+}
+
+/* FOOTER */
+
+footer{
+
+margin-top:80px;
+padding:35px;
+text-align:center;
+background:#030712;
+
+}
+
+.social{
+
+margin:20px 0;
+
+}
+
+.social a{
+
+display:inline-block;
+width:45px;
+height:45px;
+line-height:45px;
+text-align:center;
+border-radius:50%;
+background:#111827;
+color:white;
+text-decoration:none;
+margin:0 8px;
+transition:.4s;
+font-size:18px;
+
+}
+
+.social a:hover{
+
+background:#00d4ff;
+color:black;
+transform:translateY(-6px);
+
+}
+
+footer p{
+
+color:#aaa;
+
+}
+  <section id="projects">
+
+<h1 class="title">Latest Projects</h1>
+
+<div class="projects">
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900">
+
+<div class="project-content">
+
+<h2>Portfolio Website</h2>
+
+<p>
+Modern portfolio website with smooth animations,
+responsive layout and premium design.
+</p>
+
+</div>
+
+</div>
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900">
+
+<div class="project-content">
+
+<h2>Business Landing Page</h2>
+
+<p>
+Professional landing page created using HTML,
+CSS and JavaScript.
+</p>
+
+</div>
+
+</div>
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900">
+
+<div class="project-content">
+
+<h2>E-Commerce UI</h2>
+
+<p>
+Responsive shopping website with attractive
+animations and premium interface.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="contact">
+
+<h1 class="title">Contact Me</h1>
+
+<div class="contact-box">
+
+<div class="contact-info">
+
+<h2>Let's Work Together</h2>
+
+<p>👤 Vikas Chaudhary</p>
+
+<p>💻 Web Developer</p>
+
+<p>📧 vikas@email.com</p>
+
+<p>📱 +91 9876543210</p>
+
+<p>📍 Uttar Pradesh, India</p>
+
+</div>
+
+<div class="contact-form">
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea placeholder="Your Message"></textarea>
+
+<button>Send Message</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+<h2 style="color:#00d4ff;">Vikas Chaudhary</h2>
+
+<div class="social">
+
+<a href="#">F</a>
+
+<a href="#">I</a>
+
+<a href="#">L</a>
+
+<a href="#">G</a>
+
+</div>
+
+<p>
+
+© 2026 Vikas Chaudhary | Professional Web Developer
+
+</p>
+
+</footer>
+<script>
+
+const text="Professional Web Developer";
+let i=0;
+
+function typing(){
+
+if(i<text.length){
+
+document.getElementById("typing").innerHTML+=text.charAt(i);
+
+i++;
+
+setTimeout(typing,100);
+
+}
+
+}
+
+typing();
+
+</script>
+
+</body>
+
+</html>
